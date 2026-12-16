@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Афиша | Синема 5</title>
+  <meta name="description" content="Кинотеатр «Синема 5»: афиша, расписание сеансов и онлайн-покупка билетов.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/phosphor/regular/style.css">
+  <link rel="stylesheet" href="assets/vendor/phosphor/fill/style.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <section class="hero" id="hero" aria-label="Главные премьеры">
+      <div id="heroSlides"></div>
+      <div class="wrap hero-in">
+        <div class="hero-copy" id="heroCopy"></div>
+        <div class="hero-thumbs" id="heroThumbs" role="tablist" aria-label="Выбор фильма"></div>
+      </div>
+    </section>
+
+    <section class="section" id="afisha" style="padding-top:16px">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="afishaTitle">Сегодня в кино</h2>
+          <div class="dates" id="dates" role="tablist" aria-label="Выбор дня"></div>
+        </div>
+        <div class="toolbar">
+          <div class="chips" id="genres" aria-label="Жанры"></div>
+          <label class="search">
+            <span class="sr-only">Поиск фильма</span>
+            <i class="ph ph-magnifying-glass"></i>
+            <input type="search" id="search" placeholder="Найти фильм" autocomplete="off">
+          </label>
+        </div>
+        <div class="poster-grid" id="grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="soon">
+      <div class="wrap">
+        <div class="section-head"><h2 class="section-title">Скоро в кино</h2></div>
+        <div class="soon-row" id="soonRow"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap info-band">
+        <div class="info-cell is-accent reveal">
+          <span class="big">5 залов</span>
+          <p>От камерного зала на 96 мест до большого зала с 3D и Dolby Atmos.</p>
+          <a href="about.html#halls" class="link">О залах <i class="ph ph-arrow-right"></i></a>
+        </div>
+        <div class="info-cell reveal" style="--i:1">
+          <i class="ph ph-armchair"></i>
+          <h3>VIP-зал</h3>
+          <p>Кресла-реклайнеры, пледы и заказ еды прямо в зал.</p>
+        </div>
+        <div class="info-cell reveal" style="--i:2">
+          <i class="ph ph-ticket"></i>
+          <h3>Билеты онлайн</h3>
+          <p>Выберите места на схеме и оплатите заказ за пару минут.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/core.js"></script>
+  <script>boot("js/home.js");</script>
+</body>
+</html>

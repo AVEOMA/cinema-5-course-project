@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О кинотеатре | Синема 5</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/phosphor/regular/style.css">
+  <link rel="stylesheet" href="assets/vendor/phosphor/fill/style.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <div class="wrap page-head">
+      <h1>Кинотеатр «Синема 5»</h1>
+      <p>Пять залов, современный звук и удобные кресла. Показываем премьеры и возвращаем на большой экран любимые фильмы.</p>
+    </div>
+
+    <section class="section" id="halls" style="padding-top:24px">
+      <div class="wrap">
+        <div class="section-head"><h2 class="section-title">Залы</h2></div>
+        <div class="halls" id="hallsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="prices" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head"><h2 class="section-title">Цены на билеты</h2></div>
+        <div class="prices" id="pricesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts" style="padding-top:0">
+      <div class="wrap about-split">
+        <div>
+          <h2 class="section-title" style="margin-bottom:24px">Контакты</h2>
+          <ul class="contact-list">
+            <li><i class="ph ph-map-pin"></i><div><b>г. Саранск</b><span>Вход с главной парковки, 3 этаж</span></div></li>
+            <li><i class="ph ph-clock"></i><div><b>Ежедневно с 09:30 до 01:00</b><span>Касса открывается за 30 минут до первого сеанса</span></div></li>
+            <li><i class="ph ph-phone"></i><div><b><a href="tel:+78342000000">+7 (8342) 00-00-00</a></b><span>Справочная и бронирование залов</span></div></li>
+            <li><i class="ph ph-envelope-simple"></i><div><b><a href="mailto:info@cinema5.example">info@cinema5.example</a></b><span>Вопросы по заказам и возвратам</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="section-title" style="margin-bottom:24px">Правила посещения</h2>
+          <ul class="rules">
+            <li><i class="ph ph-check"></i>Электронный билет на телефоне действует наравне с бумажным.</li>
+            <li><i class="ph ph-check"></i>Вход в зал открывается за 10 минут до начала сеанса.</li>
+            <li><i class="ph ph-check"></i>Возрастные ограничения соблюдаются, на входе могут попросить документ.</li>
+            <li><i class="ph ph-check"></i>Вернуть билет можно не позднее чем за час до сеанса.</li>
+            <li><i class="ph ph-check"></i>Еду и напитки из кинобара можно брать с собой в зал.</li>
+            <li><i class="ph ph-check"></i>Детям до 5 лет билет на место не нужен, если ребёнок сидит на руках.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/core.js"></script>
+  <script>boot("js/about.js");</script>
+</body>
+</html>

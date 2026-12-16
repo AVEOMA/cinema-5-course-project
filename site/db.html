@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>База данных | Синема 5</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/phosphor/regular/style.css">
+  <link rel="stylesheet" href="assets/vendor/phosphor/fill/style.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <div class="wrap page-head">
+      <h1>База данных</h1>
+      <p class="muted" id="dbFile">Содержимое таблиц SQLite</p>
+    </div>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="chips db-tabs" id="dbTabs" role="tablist" aria-label="Таблицы"></div>
+        <div class="db-bar">
+          <label class="db-online" id="dbOnlineWrap" hidden><input type="checkbox" id="dbOnline" checked> Только онлайн-заказы</label>
+          <span class="muted" id="dbInfo"></span>
+          <button class="btn btn-ghost btn-sm" id="dbReload"><i class="ph ph-arrow-clockwise"></i>Обновить</button>
+        </div>
+        <div class="db-table-wrap"><table class="db-table" id="dbTable"></table></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/core.js"></script>
+  <script>boot("js/db.js");</script>
+</body>
+</html>

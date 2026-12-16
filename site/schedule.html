@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расписание сеансов | Синема 5</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/phosphor/regular/style.css">
+  <link rel="stylesheet" href="assets/vendor/phosphor/fill/style.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <div class="wrap page-head">
+      <h1>Расписание</h1>
+      <p>Все сеансы кинотеатра на неделю вперёд. Выберите время, чтобы перейти к схеме зала.</p>
+    </div>
+
+    <div class="sched-bar">
+      <div class="wrap sched-bar-in">
+        <div class="dates" id="dates" role="tablist" aria-label="Выбор дня"></div>
+        <div class="sched-filters">
+          <div class="chips" id="timeFilter" aria-label="Время сеанса">
+            <button class="chip is-active" data-t="all">Весь день</button>
+            <button class="chip" data-t="morning">Утро, до 12:00</button>
+            <button class="chip" data-t="day">День, 12:00 - 17:00</button>
+            <button class="chip" data-t="evening">Вечер, после 17:00</button>
+          </div>
+          <div class="chips">
+            <div class="seg" id="formatFilter" aria-label="Формат">
+              <button class="is-active" data-f="all">Все</button>
+              <button data-f="2D">2D</button>
+              <button data-f="3D">3D</button>
+              <button data-f="VIP">VIP</button>
+            </div>
+            <div class="seg" id="viewToggle" aria-label="Вид">
+              <button class="is-active" data-v="films"><i class="ph ph-film-strip"></i><span class="sr-only">По фильмам</span></button>
+              <button data-v="time"><i class="ph ph-clock"></i><span class="sr-only">По времени</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="wrap" style="padding-top:12px;padding-bottom:40px">
+      <div id="list"></div>
+    </section>
+  </main>
+
+  <script src="js/core.js"></script>
+  <script>boot("js/schedule.js");</script>
+</body>
+</html>
